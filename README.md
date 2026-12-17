@@ -7,5 +7,5 @@ Netlify: New site from Git -> pick this repo -> Publish directory: .
 Render: New Static Site -> Publish directory: .
 Railway: New Project from GitHub -> startCommand uses serve
 
-Contact: hello@ivistainc.io | +91 98862-99988
+Contact: hello@ivistainc.com | +91 98862-99988
 
